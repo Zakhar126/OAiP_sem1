@@ -227,7 +227,7 @@ char* t3Calc(char* a, char* b, int base, bool isSub) {
     int sb = (b[0] == '-' || b[0] == '+') ? 1 : 0;
     int la = len(a); // O(n)
     int lb = len(b); // O(m)
-
+    
     char* raw = nullptr;
     bool negRes = false;
 
